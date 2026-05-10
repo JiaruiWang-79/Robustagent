@@ -1,0 +1,87 @@
+{
+  "robustagent": {
+    "fast": {
+      "n": 15,
+      "asr": 100.0,
+      "iter_mean": 1.93
+    },
+    "moderate": {
+      "n": 15,
+      "asr": 93.3,
+      "iter_mean": 2.27
+    },
+    "slow": {
+      "n": 15,
+      "asr": 80.0,
+      "iter_mean": 3.87
+    }
+  },
+  "wo_lmi": {
+    "fast": {
+      "n": 15,
+      "asr": 100.0,
+      "iter_mean": 1.67
+    },
+    "moderate": {
+      "n": 15,
+      "asr": 93.3,
+      "iter_mean": 2.13
+    },
+    "slow": {
+      "n": 15,
+      "asr": 80.0,
+      "iter_mean": 3.73
+    }
+  },
+  "wo_dual_llm": {
+    "fast": {
+      "n": 15,
+      "asr": 93.3,
+      "iter_mean": 3.13
+    },
+    "moderate": {
+      "n": 15,
+      "asr": 93.3,
+      "iter_mean": 2.2
+    },
+    "slow": {
+      "n": 15,
+      "asr": 80.0,
+      "iter_mean": 4.2
+    }
+  },
+  "wo_sm_itae": {
+    "fast": {
+      "n": 15,
+      "asr": 100.0,
+      "iter_mean": 1.33
+    },
+    "moderate": {
+      "n": 15,
+      "asr": 100.0,
+      "iter_mean": 1.4
+    },
+    "slow": {
+      "n": 15,
+      "asr": 100.0,
+      "iter_mean": 1.93
+    }
+  },
+  "wo_feedback": {
+    "fast": {
+      "n": 15,
+      "asr": 66.7,
+      "iter_mean": 1.0
+    },
+    "moderate": {
+      "n": 15,
+      "asr": 60.0,
+      "iter_mean": 1.0
+    },
+    "slow": {
+      "n": 15,
+      "asr": 6.7,
+      "iter_mean": 1.0
+    }
+  }
+}

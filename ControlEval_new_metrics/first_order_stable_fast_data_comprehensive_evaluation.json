@@ -1,0 +1,116 @@
+{
+  "data_file": "ControlEval_new_metrics/first_order_stable_fast_data.json",
+  "total_systems": 50,
+  "param_combinations": [
+    [
+      0.5,
+      3.1622776601683795
+    ],
+    [
+      1.0,
+      3.1622776601683795
+    ],
+    [
+      2.0,
+      3.1622776601683795
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      5.0
+    ]
+  ],
+  "threshold": -0.01,
+  "overall_metrics": {
+    "total": 250,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "specificity": 0.0,
+    "tp": 250,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0
+  },
+  "param_metrics": {
+    "\u03c9_L=0.50, \u03b2_b=3.16": {
+      "total": 50,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "specificity": 0.0,
+      "tp": 50,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "\u03c9_L=1.00, \u03b2_b=3.16": {
+      "total": 50,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "specificity": 0.0,
+      "tp": 50,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "\u03c9_L=2.00, \u03b2_b=3.16": {
+      "total": 50,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "specificity": 0.0,
+      "tp": 50,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "\u03c9_L=1.00, \u03b2_b=1.00": {
+      "total": 50,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "specificity": 0.0,
+      "tp": 50,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "\u03c9_L=1.00, \u03b2_b=5.00": {
+      "total": 50,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "specificity": 0.0,
+      "tp": 50,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "scenario_metrics": {
+    "fast": {
+      "total": 250,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "specificity": 0.0,
+      "tp": 250,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "total_evaluations": 250
+}

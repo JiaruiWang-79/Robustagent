@@ -1,0 +1,902 @@
+[
+    {
+        "id": 0,
+        "num": [
+            19.95021931031938
+        ],
+        "den": [
+            1,
+            0.3896702460734107
+        ],
+        "phase_margin_min": 71.54215764094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 23.505821787204905,
+        "rise_time_max": 63.942596283308376,
+        "ITAE_max": 0.02987450963045471
+    },
+    {
+        "id": 1,
+        "num": [
+            7.655708181262964
+        ],
+        "den": [
+            1,
+            14.550345193500485
+        ],
+        "phase_margin_min": 63.96436599038023,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.3800674668769655,
+        "rise_time_max": 1.7940853721448629,
+        "ITAE_max": 0.8208007362437791
+    },
+    {
+        "id": 2,
+        "num": [
+            18.662384850325665
+        ],
+        "den": [
+            1,
+            18.602958674563435
+        ],
+        "phase_margin_min": 49.08687317636779,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.4889098904703061,
+        "rise_time_max": 1.2674478781075211,
+        "ITAE_max": 0.624904880044095
+    },
+    {
+        "id": 3,
+        "num": [
+            2.1898341598528726
+        ],
+        "den": [
+            1,
+            10.985103546166963
+        ],
+        "phase_margin_min": 81.74224400930163,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.4892839324520519,
+        "rise_time_max": 2.5405514351218037,
+        "ITAE_max": 1.0446286984671802
+    },
+    {
+        "id": 4,
+        "num": [
+            5.008694487582518
+        ],
+        "den": [
+            1,
+            7.128445742178252
+        ],
+        "phase_margin_min": 84.68263741693119,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.0577045073749531,
+        "rise_time_max": 3.480277800055703,
+        "ITAE_max": 0.7411592465027593
+    },
+    {
+        "id": 5,
+        "num": [
+            0.8168824160971321
+        ],
+        "den": [
+            1,
+            16.390997240152185
+        ],
+        "phase_margin_min": 69.95100280438734,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.693493330913513,
+        "rise_time_max": 1.5520477161636133,
+        "ITAE_max": 1.1910615200298795
+    },
+    {
+        "id": 6,
+        "num": [
+            5.467783159310167
+        ],
+        "den": [
+            1,
+            14.245876106580365
+        ],
+        "phase_margin_min": 48.613764807507046,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.7329938249629567,
+        "rise_time_max": 1.802102215727641,
+        "ITAE_max": 0.9050840575828267
+    },
+    {
+        "id": 7,
+        "num": [
+            5.659489358120333
+        ],
+        "den": [
+            1,
+            3.4440519369714453
+        ],
+        "phase_margin_min": 70.6323570828715,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.6141170909045222,
+        "rise_time_max": 6.748355397753048,
+        "ITAE_max": 0.8311041977593293
+    },
+    {
+        "id": 8,
+        "num": [
+            9.386574077152185
+        ],
+        "den": [
+            1,
+            11.332732658016571
+        ],
+        "phase_margin_min": 86.5353631515971,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.6962145365656711,
+        "rise_time_max": 2.157486033893542,
+        "ITAE_max": 0.6863443544981664
+    },
+    {
+        "id": 9,
+        "num": [
+            6.6539543898007985
+        ],
+        "den": [
+            1,
+            4.108020600409638
+        ],
+        "phase_margin_min": 53.76054602907687,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 2.4057205072905004,
+        "rise_time_max": 7.382233589253815,
+        "ITAE_max": 0.5998370680172882
+    },
+    {
+        "id": 10,
+        "num": [
+            4.431075292469882
+        ],
+        "den": [
+            1,
+            11.53167009271121
+        ],
+        "phase_margin_min": 82.67591282146468,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.6343519466756583,
+        "rise_time_max": 1.8560297597989,
+        "ITAE_max": 0.9057378044017689
+    },
+    {
+        "id": 11,
+        "num": [
+            19.137801559709132
+        ],
+        "den": [
+            1,
+            5.474162581352333
+        ],
+        "phase_margin_min": 67.21508507413465,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.6949352059115692,
+        "rise_time_max": 5.135447952810844,
+        "ITAE_max": 0.2812326239795675
+    },
+    {
+        "id": 12,
+        "num": [
+            3.2333182303257604
+        ],
+        "den": [
+            1,
+            11.628527878370436
+        ],
+        "phase_margin_min": 69.55216576147404,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.5155919443432524,
+        "rise_time_max": 2.2630070658379613,
+        "ITAE_max": 0.9805145549342297
+    },
+    {
+        "id": 13,
+        "num": [
+            7.696864301313748
+        ],
+        "den": [
+            1,
+            6.851511747243936
+        ],
+        "phase_margin_min": 66.06378574309556,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.8669596267390718,
+        "rise_time_max": 3.8109264671251597,
+        "ITAE_max": 0.5949325004650363
+    },
+    {
+        "id": 14,
+        "num": [
+            16.433741873328366
+        ],
+        "den": [
+            1,
+            9.061793899776784
+        ],
+        "phase_margin_min": 73.60368488157198,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.1131267849125115,
+        "rise_time_max": 3.4110099133814877,
+        "ITAE_max": 0.4467624045491092
+    },
+    {
+        "id": 15,
+        "num": [
+            19.313600594383253
+        ],
+        "den": [
+            1,
+            17.115960155229047
+        ],
+        "phase_margin_min": 74.34661610844017,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.41716249072710615,
+        "rise_time_max": 1.5174580286202566,
+        "ITAE_max": 0.5882951221840288
+    },
+    {
+        "id": 16,
+        "num": [
+            19.78517079007646
+        ],
+        "den": [
+            1,
+            2.853974670916657
+        ],
+        "phase_margin_min": 68.26522079295809,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 3.280516159638079,
+        "rise_time_max": 7.512607578341275,
+        "ITAE_max": 0.16184248259744172
+    },
+    {
+        "id": 17,
+        "num": [
+            11.943753039181233
+        ],
+        "den": [
+            1,
+            16.247813466176623
+        ],
+        "phase_margin_min": 63.89605662235536,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.4532529264086578,
+        "rise_time_max": 1.3011336510707956,
+        "ITAE_max": 0.7217526173555542
+    },
+    {
+        "id": 18,
+        "num": [
+            3.320442644077629
+        ],
+        "den": [
+            1,
+            4.299025688015659
+        ],
+        "phase_margin_min": 70.59196562783026,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.364623858960503,
+        "rise_time_max": 7.314930770534992,
+        "ITAE_max": 1.7481891152834816
+    },
+    {
+        "id": 19,
+        "num": [
+            5.336153072293279
+        ],
+        "den": [
+            1,
+            2.574309915181192
+        ],
+        "phase_margin_min": 76.93668846553255,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 2.289069462829466,
+        "rise_time_max": 9.142942897710563,
+        "ITAE_max": 0.9524147588981097
+    },
+    {
+        "id": 20,
+        "num": [
+            0.5397669051779812
+        ],
+        "den": [
+            1,
+            10.256896368728091
+        ],
+        "phase_margin_min": 70.67215987420366,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.7196573647555247,
+        "rise_time_max": 2.4862741682918017,
+        "ITAE_max": 1.4513560224860202
+    },
+    {
+        "id": 21,
+        "num": [
+            6.2081871283511045
+        ],
+        "den": [
+            1,
+            4.469900793794303
+        ],
+        "phase_margin_min": 49.86817387321499,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.2999437671750678,
+        "rise_time_max": 4.998708646114835,
+        "ITAE_max": 0.6660621590351732
+    },
+    {
+        "id": 22,
+        "num": [
+            15.349779988482958
+        ],
+        "den": [
+            1,
+            0.41489356782555586
+        ],
+        "phase_margin_min": 70.89001107629628,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 17.07185032524028,
+        "rise_time_max": 73.43225295120148,
+        "ITAE_max": 0.042691998074547585
+    },
+    {
+        "id": 23,
+        "num": [
+            4.990805981032311
+        ],
+        "den": [
+            1,
+            9.370889311454107
+        ],
+        "phase_margin_min": 57.70589631501298,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.066889182408481,
+        "rise_time_max": 3.3375882792212344,
+        "ITAE_max": 0.8198268405633242
+    },
+    {
+        "id": 24,
+        "num": [
+            8.411373627275822
+        ],
+        "den": [
+            1,
+            9.488242434425985
+        ],
+        "phase_margin_min": 69.01182545443845,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.8202631349037973,
+        "rise_time_max": 2.455517942358365,
+        "ITAE_max": 0.6662676756482575
+    },
+    {
+        "id": 25,
+        "num": [
+            14.733497663073527
+        ],
+        "den": [
+            1,
+            9.963695078754577
+        ],
+        "phase_margin_min": 68.7530586753316,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.7337828630079151,
+        "rise_time_max": 2.5266603497136098,
+        "ITAE_max": 0.5067380310758273
+    },
+    {
+        "id": 26,
+        "num": [
+            19.09209236809402
+        ],
+        "den": [
+            1,
+            14.259046523171431
+        ],
+        "phase_margin_min": 55.83828313486874,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.5772097774419214,
+        "rise_time_max": 1.937921740116892,
+        "ITAE_max": 0.5357154226241679
+    },
+    {
+        "id": 27,
+        "num": [
+            19.994934680286498
+        ],
+        "den": [
+            1,
+            6.859701845682293
+        ],
+        "phase_margin_min": 61.608261522154365,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.9226843896181309,
+        "rise_time_max": 3.846876720367976,
+        "ITAE_max": 0.3218789177631423
+    },
+    {
+        "id": 28,
+        "num": [
+            6.320967437802861
+        ],
+        "den": [
+            1,
+            7.289934314716213
+        ],
+        "phase_margin_min": 83.84770312804362,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.379452302315554,
+        "rise_time_max": 3.3010918063638535,
+        "ITAE_max": 0.6757609937987794
+    },
+    {
+        "id": 29,
+        "num": [
+            10.978125462353239
+        ],
+        "den": [
+            1,
+            17.083312861637545
+        ],
+        "phase_margin_min": 63.14842066554547,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.5237932538140249,
+        "rise_time_max": 1.7135803433074532,
+        "ITAE_max": 0.7622201849900107
+    },
+    {
+        "id": 30,
+        "num": [
+            9.854118652835435
+        ],
+        "den": [
+            1,
+            3.561561256419422
+        ],
+        "phase_margin_min": 65.53783782075183,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.7868445442349188,
+        "rise_time_max": 6.423655109705079,
+        "ITAE_max": 0.34204947122530616
+    },
+    {
+        "id": 31,
+        "num": [
+            7.6421490195077935
+        ],
+        "den": [
+            1,
+            13.781019276804518
+        ],
+        "phase_margin_min": 73.70325578288853,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.7094407436681215,
+        "rise_time_max": 2.1041789625720724,
+        "ITAE_max": 0.8060386814270746
+    },
+    {
+        "id": 32,
+        "num": [
+            8.735605489897411
+        ],
+        "den": [
+            1,
+            12.635297222069681
+        ],
+        "phase_margin_min": 69.7602329187831,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.446300028386919,
+        "rise_time_max": 1.9289217909352427,
+        "ITAE_max": 0.7412854416401473
+    },
+    {
+        "id": 33,
+        "num": [
+            10.240343534340225
+        ],
+        "den": [
+            1,
+            15.473930364339589
+        ],
+        "phase_margin_min": 83.043721897612,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.6462816617883543,
+        "rise_time_max": 1.7844828678472107,
+        "ITAE_max": 0.753710969800887
+    },
+    {
+        "id": 34,
+        "num": [
+            1.6451729940316895
+        ],
+        "den": [
+            1,
+            5.640905868729365
+        ],
+        "phase_margin_min": 87.82295767678576,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.3378142673421063,
+        "rise_time_max": 4.934726621242543,
+        "ITAE_max": 2.6058452802629484
+    },
+    {
+        "id": 35,
+        "num": [
+            2.7261890853326816
+        ],
+        "den": [
+            1,
+            4.560618913046296
+        ],
+        "phase_margin_min": 75.52471722008585,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 2.243166126243865,
+        "rise_time_max": 6.608601641774613,
+        "ITAE_max": 2.115188738166838
+    },
+    {
+        "id": 36,
+        "num": [
+            9.17789591044831
+        ],
+        "den": [
+            1,
+            2.035374758921183
+        ],
+        "phase_margin_min": 52.649480478264074,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 3.8607400991117684,
+        "rise_time_max": 13.113027112067948,
+        "ITAE_max": 0.27316585991086195
+    },
+    {
+        "id": 37,
+        "num": [
+            11.322793488699942
+        ],
+        "den": [
+            1,
+            15.638785720251887
+        ],
+        "phase_margin_min": 68.24236667634301,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.618028639812277,
+        "rise_time_max": 1.760800788827446,
+        "ITAE_max": 0.7264938971911292
+    },
+    {
+        "id": 38,
+        "num": [
+            6.424448762205992
+        ],
+        "den": [
+            1,
+            0.7910055989996865
+        ],
+        "phase_margin_min": 82.87809934588057,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 8.10338972277501,
+        "rise_time_max": 31.151476873927447,
+        "ITAE_max": 0.4174602491270978
+    },
+    {
+        "id": 39,
+        "num": [
+            14.920967607239577
+        ],
+        "den": [
+            1,
+            19.463644752539608
+        ],
+        "phase_margin_min": 58.965702454620974,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.31802084084953697,
+        "rise_time_max": 1.153423082400739,
+        "ITAE_max": 0.7084886208749398
+    },
+    {
+        "id": 40,
+        "num": [
+            0.7692771522810781
+        ],
+        "den": [
+            1,
+            18.60141449520489
+        ],
+        "phase_margin_min": 56.79997939165699,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.539721478292288,
+        "rise_time_max": 1.2734298939081359,
+        "ITAE_max": 1.2006227757453416
+    },
+    {
+        "id": 41,
+        "num": [
+            5.35999960403716
+        ],
+        "den": [
+            1,
+            8.885119142469165
+        ],
+        "phase_margin_min": 58.83883333140849,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.7034520750968257,
+        "rise_time_max": 2.456227287599955,
+        "ITAE_max": 0.7842990446664013
+    },
+    {
+        "id": 42,
+        "num": [
+            6.883083690000553
+        ],
+        "den": [
+            1,
+            9.619751914140116
+        ],
+        "phase_margin_min": 79.78591476506685,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.8778506777563958,
+        "rise_time_max": 2.7330620281503277,
+        "ITAE_max": 0.7324725227707569
+    },
+    {
+        "id": 43,
+        "num": [
+            19.013290302217914
+        ],
+        "den": [
+            1,
+            5.509683402906749
+        ],
+        "phase_margin_min": 85.29137422677246,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.854536608738631,
+        "rise_time_max": 6.06559633986453,
+        "ITAE_max": 0.28406607788909843
+    },
+    {
+        "id": 44,
+        "num": [
+            16.136705160642695
+        ],
+        "den": [
+            1,
+            15.716366792639098
+        ],
+        "phase_margin_min": 56.84403935067319,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.49066055866965896,
+        "rise_time_max": 1.5275825958421396,
+        "ITAE_max": 0.6180006443889998
+    },
+    {
+        "id": 45,
+        "num": [
+            4.8280010601583365
+        ],
+        "den": [
+            1,
+            11.047656389752404
+        ],
+        "phase_margin_min": 82.25391766756279,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.5380883840790287,
+        "rise_time_max": 2.342212881960698,
+        "ITAE_max": 0.8728747340035077
+    },
+    {
+        "id": 46,
+        "num": [
+            10.645786319352997
+        ],
+        "den": [
+            1,
+            1.5623926006892073
+        ],
+        "phase_margin_min": 48.553825399337036,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 4.5854676898653945,
+        "rise_time_max": 17.55332876324829,
+        "ITAE_max": 0.174600327490186
+    },
+    {
+        "id": 47,
+        "num": [
+            10.430313924349823
+        ],
+        "den": [
+            1,
+            8.147307619208505
+        ],
+        "phase_margin_min": 59.93526382270063,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.7635240400681571,
+        "rise_time_max": 3.106025859413333,
+        "ITAE_max": 0.552260600963441
+    },
+    {
+        "id": 48,
+        "num": [
+            5.578467997751031
+        ],
+        "den": [
+            1,
+            16.25459784202935
+        ],
+        "phase_margin_min": 78.78425919774527,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.4988363915686775,
+        "rise_time_max": 1.8736155923524518,
+        "ITAE_max": 0.9319581661725453
+    },
+    {
+        "id": 49,
+        "num": [
+            8.426386705092163
+        ],
+        "den": [
+            1,
+            8.591219582173062
+        ],
+        "phase_margin_min": 85.52346882139858,
+        "steadystate_error_max": 0.0001,
+        "metadata": "First order system with different response speed requirements.",
+        "scenario": "slow",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.0186898393054198,
+        "rise_time_max": 2.6058357258875575,
+        "ITAE_max": 0.6353282648927459
+    }
+]

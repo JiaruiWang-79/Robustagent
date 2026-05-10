@@ -1,0 +1,1058 @@
+[
+    {
+        "id": 0,
+        "num": [
+            1125
+        ],
+        "den": [
+            1,
+            84.2,
+            1845,
+            7020,
+            13500
+        ],
+        "phase_margin_min": 55.54215764094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fourth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.16723545736093184,
+        "rise_time_max": 1.444240747686282,
+        "ITAE_max": 40.89336586368827
+    },
+    {
+        "id": 1,
+        "num": [
+            225
+        ],
+        "den": [
+            1,
+            54.2,
+            219,
+            450
+        ],
+        "phase_margin_min": 56.54215764094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.2,
+        "rise_time_min": 0.016723545736093182,
+        "rise_time_max": 1.2740747686282,
+        "ITAE_max": 19.57978606768462
+    },
+    {
+        "id": 2,
+        "num": [
+            225
+        ],
+        "den": [
+            1,
+            54.2,
+            214,
+            200
+        ],
+        "phase_margin_min": 65.54215764094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.19112623698392214,
+        "rise_time_max": 3.6560854498608,
+        "ITAE_max": 22.905295566322003
+    },
+    {
+        "id": 3,
+        "num": [
+            225
+        ],
+        "den": [
+            1,
+            14.2,
+            46,
+            40
+        ],
+        "phase_margin_min": 62.54215764094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.2,
+        "rise_time_min": 0.4191126236983922,
+        "rise_time_max": 3.360854498608,
+        "ITAE_max": 19.13834875136564
+    },
+    {
+        "id": 4,
+        "num": [
+            50,
+            675
+        ],
+        "den": [
+            1,
+            14.2,
+            46,
+            40
+        ],
+        "phase_margin_min": 60.94216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.3631262369839221,
+        "rise_time_max": 4.0560854498608006,
+        "ITAE_max": 4.362593352791089
+    },
+    {
+        "id": 5,
+        "num": [
+            10,
+            45
+        ],
+        "den": [
+            1,
+            13.6,
+            40,
+            40
+        ],
+        "phase_margin_min": 54.94216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.20312623698392215,
+        "rise_time_max": 2.7360854498608003,
+        "ITAE_max": 18.275483000837106
+    },
+    {
+        "id": 6,
+        "num": [
+            100,
+            450
+        ],
+        "den": [
+            1,
+            28.6,
+            194,
+            460,
+            400
+        ],
+        "phase_margin_min": 52.94216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fourth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.2,
+        "rise_time_min": 0.037735457360931854,
+        "rise_time_max": 2.7440747686281997,
+        "ITAE_max": 22.289849424294175
+    },
+    {
+        "id": 7,
+        "num": [
+            100,
+            200,
+            450
+        ],
+        "den": [
+            1,
+            33.6,
+            288,
+            753.6,
+            704
+        ],
+        "phase_margin_min": 65.94216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fourth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.21273545736093186,
+        "rise_time_max": 3.0940747686281997,
+        "ITAE_max": 25.950120046905177
+    },
+    {
+        "id": 8,
+        "num": [
+            1,
+            1,
+            2,
+            4.5
+        ],
+        "den": [
+            1,
+            10.8,
+            38.92,
+            61.2,
+            36
+        ],
+        "phase_margin_min": 55.94216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fourth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.2,
+        "rise_time_min": 0.21273545736093186,
+        "rise_time_max": 3.7940747686281995,
+        "ITAE_max": 111.38281076027083
+    },
+    {
+        "id": 9,
+        "num": [
+            1,
+            2,
+            4.5
+        ],
+        "den": [
+            1,
+            10.8,
+            59.92,
+            212.4,
+            225
+        ],
+        "phase_margin_min": 70.94216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fourth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.24312623698392213,
+        "rise_time_max": 3.6960854498608002,
+        "ITAE_max": 84.8069878346559
+    },
+    {
+        "id": 10,
+        "num": [
+            10,
+            20,
+            45
+        ],
+        "den": [
+            1,
+            40.8,
+            383.92,
+            2010,
+            6597,
+            6750
+        ],
+        "phase_margin_min": 67.94216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.024312623698392214,
+        "rise_time_max": 3.2960854498608003,
+        "ITAE_max": 89.13443488584466
+    },
+    {
+        "id": 11,
+        "num": [
+            10,
+            40,
+            85,
+            90
+        ],
+        "den": [
+            1,
+            60.8,
+            599.92,
+            3208,
+            10845,
+            11250
+        ],
+        "phase_margin_min": 75.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.024312623698392214,
+        "rise_time_max": 4.560854498608,
+        "ITAE_max": 70.22099477911692
+    },
+    {
+        "id": 12,
+        "num": [
+            10,
+            70,
+            165,
+            135
+        ],
+        "den": [
+            1,
+            50.8,
+            491.92,
+            2609,
+            8721,
+            9000
+        ],
+        "phase_margin_min": 70.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.0024312623698392213,
+        "rise_time_max": 5.360854498608,
+        "ITAE_max": 71.40664222020214
+    },
+    {
+        "id": 13,
+        "num": [
+            10,
+            40,
+            75,
+            135
+        ],
+        "den": [
+            1,
+            56.2,
+            727.36,
+            3521.8,
+            14121,
+            9000
+        ],
+        "phase_margin_min": 60.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.004096992513472602,
+        "rise_time_max": 4.7128117736776,
+        "ITAE_max": 123.20636752871636
+    },
+    {
+        "id": 14,
+        "num": [
+            225
+        ],
+        "den": [
+            1,
+            54.2,
+            219,
+            450
+        ],
+        "phase_margin_min": 50.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.2,
+        "rise_time_min": 0.001,
+        "rise_time_max": 0.9128117736776,
+        "ITAE_max": 19.57978606768462
+    },
+    {
+        "id": 15,
+        "num": [
+            30,
+            135
+        ],
+        "den": [
+            1,
+            14.2,
+            58,
+            160
+        ],
+        "phase_margin_min": 65.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.012312623698392214,
+        "rise_time_max": 2.960854498608,
+        "ITAE_max": 10.468389703169105
+    },
+    {
+        "id": 16,
+        "num": [
+            10,
+            10,
+            45
+        ],
+        "den": [
+            1,
+            43.6,
+            169,
+            1000
+        ],
+        "phase_margin_min": 60.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.012312623698392214,
+        "rise_time_max": 4.160854498608,
+        "ITAE_max": 103.38489828483188
+    },
+    {
+        "id": 17,
+        "num": [
+            10,
+            10,
+            45
+        ],
+        "den": [
+            1,
+            7.6,
+            39.4,
+            100
+        ],
+        "phase_margin_min": 60.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.012312623698392214,
+        "rise_time_max": 3.960854498608,
+        "ITAE_max": 81.21196580278735
+    },
+    {
+        "id": 18,
+        "num": [
+            10,
+            10,
+            45
+        ],
+        "den": [
+            1,
+            9.6,
+            30.4,
+            225
+        ],
+        "phase_margin_min": 30.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.012312623698392214,
+        "rise_time_max": 1.9608544986079999,
+        "ITAE_max": 104.2249945907246
+    },
+    {
+        "id": 19,
+        "num": [
+            45
+        ],
+        "den": [
+            1,
+            14.4,
+            52.6,
+            36
+        ],
+        "phase_margin_min": 42.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.2,
+        "rise_time_min": 0.012312623698392214,
+        "rise_time_max": 5.560854498608,
+        "ITAE_max": 10.185411541937661
+    },
+    {
+        "id": 20,
+        "num": [
+            45
+        ],
+        "den": [
+            1,
+            8.4,
+            101.2,
+            449.4,
+            324
+        ],
+        "phase_margin_min": 45.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fourth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.012312623698392214,
+        "rise_time_max": 5.160854498608,
+        "ITAE_max": 110.12457530849495
+    },
+    {
+        "id": 21,
+        "num": [
+            10
+        ],
+        "den": [
+            1,
+            86.4,
+            441.4,
+            324
+        ],
+        "phase_margin_min": 50.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.24351511384585,
+        "rise_time_min": 0.010773545736093185,
+        "rise_time_max": 3.5074768628199995,
+        "ITAE_max": 121.36873467302712
+    },
+    {
+        "id": 22,
+        "num": [
+            10,
+            100
+        ],
+        "den": [
+            1,
+            85.8,
+            392.8,
+            324
+        ],
+        "phase_margin_min": 55.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.010773545736093185,
+        "rise_time_max": 3.5747686281999997,
+        "ITAE_max": 68.764953866496
+    },
+    {
+        "id": 23,
+        "num": [
+            10,
+            100
+        ],
+        "den": [
+            1,
+            85.8,
+            392.8,
+            324
+        ],
+        "phase_margin_min": 55.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.010773545736093185,
+        "rise_time_max": 3.5747686281999997,
+        "ITAE_max": 68.764953866496
+    },
+    {
+        "id": 24,
+        "num": [
+            10,
+            100
+        ],
+        "den": [
+            1,
+            4.9,
+            85.48,
+            389.2,
+            324
+        ],
+        "phase_margin_min": 58.0094216,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fourth order system with response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.010773545736093185,
+        "rise_time_max": 3.2247686281999997,
+        "ITAE_max": 95.86100556398495
+    },
+    {
+        "id": 25,
+        "num": [
+            16.272325810243217
+        ],
+        "den": [
+            1,
+            199.5630323798808,
+            88943.7426321395,
+            -367793.3868255715
+        ],
+        "phase_margin_min": 80.83554946277624,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.06818111718798751,
+        "rise_time_max": 0.6480617959064883,
+        "ITAE_max": 0.20999204565677143
+    },
+    {
+        "id": 26,
+        "num": [
+            11.845906615195586
+        ],
+        "den": [
+            1,
+            238.75265826337844,
+            79170.72533054325,
+            -1446864.9540486075
+        ],
+        "phase_margin_min": 68.98194558247454,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.01767301503132351,
+        "rise_time_max": 0.17872970650405867,
+        "ITAE_max": 0.015972153993513476
+    },
+    {
+        "id": 27,
+        "num": [
+            3.241657204494175
+        ],
+        "den": [
+            1,
+            239.55083121072317,
+            83213.71424279522,
+            -103634.63410124906
+        ],
+        "phase_margin_min": 89.84786314109925,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.300893778119451,
+        "rise_time_max": 1.9665125006194697,
+        "ITAE_max": 1.9335857075463199
+    },
+    {
+        "id": 28,
+        "num": [
+            8.99464437711115
+        ],
+        "den": [
+            1,
+            403.4470287940272,
+            81438.63917194455,
+            -1131551.498330009
+        ],
+        "phase_margin_min": 67.6782618961646,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.03234692155773907,
+        "rise_time_max": 0.17858630721541002,
+        "ITAE_max": 0.015946534562418405
+    },
+    {
+        "id": 29,
+        "num": [
+            2.811522939927506
+        ],
+        "den": [
+            1,
+            376.35277872154563,
+            38553.63887197997,
+            -186796.18544042896
+        ],
+        "phase_margin_min": 47.324221956914606,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.025584148985776357,
+        "rise_time_max": 0.41222535922257514,
+        "ITAE_max": 0.08496487339309056
+    },
+    {
+        "id": 30,
+        "num": [
+            3.112197486201553
+        ],
+        "den": [
+            1,
+            447.0940703444551,
+            61592.73625208091,
+            -1285642.4182763775
+        ],
+        "phase_margin_min": 72.34856035644513,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.018659066725804044,
+        "rise_time_max": 0.17075020129080606,
+        "ITAE_max": 0.014577815620425394
+    },
+    {
+        "id": 31,
+        "num": [
+            15.73699279935474
+        ],
+        "den": [
+            1,
+            308.6416538570542,
+            73106.81714670076,
+            -331318.44089900935
+        ],
+        "phase_margin_min": 77.67818665231877,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.03656849849145848,
+        "rise_time_max": 0.634147681010128,
+        "ITAE_max": 0.2010716406652615
+    },
+    {
+        "id": 32,
+        "num": [
+            11.454884640807192
+        ],
+        "den": [
+            1,
+            193.22918874343662,
+            81653.1557731338,
+            -1070667.3245319158
+        ],
+        "phase_margin_min": 85.57695417611781,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.040775953062626845,
+        "rise_time_max": 0.1344173898226625,
+        "ITAE_max": 0.009034017343368806
+    },
+    {
+        "id": 33,
+        "num": [
+            2.174990262201689
+        ],
+        "den": [
+            1,
+            432.73917123915965,
+            61790.524386045865,
+            -744913.2224591208
+        ],
+        "phase_margin_min": 77.2107999908716,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.012418886806675288,
+        "rise_time_max": 0.24325681102149002,
+        "ITAE_max": 0.029586938054172455
+    },
+    {
+        "id": 34,
+        "num": [
+            5.776568718654286
+        ],
+        "den": [
+            1,
+            331.3799548052221,
+            63704.46089006954,
+            -1200401.2694635473
+        ],
+        "phase_margin_min": 46.05605563211962,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.018897963850478986,
+        "rise_time_max": 0.12551511540303179,
+        "ITAE_max": 0.007877022097318193
+    },
+    {
+        "id": 35,
+        "num": [
+            11.802030353432615
+        ],
+        "den": [
+            1,
+            112.80387632244339,
+            -92.76469031471396,
+            708.2364609184342
+        ],
+        "phase_margin_min": 45.6901131512152,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 4.248206800822733,
+        "rise_time_max": 10.999053685376731,
+        "ITAE_max": 123.20718355155302
+    },
+    {
+        "id": 36,
+        "num": [
+            1.0745082026218225
+        ],
+        "den": [
+            1,
+            161.92828709061368,
+            -104.44207699407742,
+            33.5502432847659
+        ],
+        "phase_margin_min": 56.53040427526016,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 8.473262908265808,
+        "rise_time_max": 15.545712977806861,
+        "ITAE_max": 73.48559497339818
+    },
+    {
+        "id": 37,
+        "num": [
+            4.145825154876584
+        ],
+        "den": [
+            1,
+            120.47337605098794,
+            -959.3440512498836,
+            3050.1430905899783
+        ],
+        "phase_margin_min": 52.44895587507733,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.5953776317047181,
+        "rise_time_max": 1.3997145462332896,
+        "ITAE_max": 389953866344649.1
+    },
+    {
+        "id": 38,
+        "num": [
+            5.172085905210931
+        ],
+        "den": [
+            1,
+            101.38913090105645,
+            -360.1651350453766,
+            485.8829058427689
+        ],
+        "phase_margin_min": 47.9421079369642,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.0639340563023518,
+        "rise_time_max": 2.691365242446066,
+        "ITAE_max": 5809374.932832941
+    },
+    {
+        "id": 39,
+        "num": [
+            14.4898873620172
+        ],
+        "den": [
+            1,
+            167.82933019199308,
+            -418.753430501405,
+            953.2755563849989
+        ],
+        "phase_margin_min": 59.35320067895755,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.8424076061706354,
+        "rise_time_max": 3.689089084505281,
+        "ITAE_max": 41371.53005034788
+    },
+    {
+        "id": 40,
+        "num": [
+            6.619909200003848
+        ],
+        "den": [
+            1,
+            115.22679395184423,
+            -239.17265214135227,
+            458.7821891346974
+        ],
+        "phase_margin_min": 59.553817228972726,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.9454466199585,
+        "rise_time_max": 4.532448364795665,
+        "ITAE_max": 5883.444408579866
+    },
+    {
+        "id": 41,
+        "num": [
+            8.439884774839957
+        ],
+        "den": [
+            1,
+            138.55264433404284,
+            -60.700944549056125,
+            22.28895981779707
+        ],
+        "phase_margin_min": 70.28758786341585,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 11.23436127073089,
+        "rise_time_max": 19.539098897628676,
+        "ITAE_max": 56.854084260672465
+    },
+    {
+        "id": 42,
+        "num": [
+            15.77853817349982
+        ],
+        "den": [
+            1,
+            188.33950781050305,
+            -61.896086346282615,
+            48.457656610335675
+        ],
+        "phase_margin_min": 65.55223927853642,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 12.139040058248343,
+        "rise_time_max": 33.0931155337585,
+        "ITAE_max": 96.09823824606751
+    },
+    {
+        "id": 43,
+        "num": [
+            12.206733841090147
+        ],
+        "den": [
+            1,
+            183.12465733415306,
+            -182.03706450820604,
+            86.6466915311823
+        ],
+        "phase_margin_min": 58.651485387848076,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 5.052344131030745,
+        "rise_time_max": 10.369941508598622,
+        "ITAE_max": 671.8643507615254
+    },
+    {
+        "id": 44,
+        "num": [
+            16.76055117497709
+        ],
+        "den": [
+            1,
+            189.08492575735434,
+            -151.72867187088337,
+            249.49435967565313
+        ],
+        "phase_margin_min": 53.93420101346001,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Third order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 6.897080594225305,
+        "rise_time_max": 13.767424507165243,
+        "ITAE_max": 117.7446848077764
+    },
+    {
+        "id": 45,
+        "num": [
+            2311.8347248513264
+        ],
+        "den": [
+            1,
+            19.452199178921468,
+            523.243494598562,
+            9861.9845778548,
+            0,
+            0
+        ],
+        "phase_margin_min": 48.1072860313295,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.1257862306901965,
+        "rise_time_max": 5.210009180317622,
+        "ITAE_max": 76.87359142626245
+    },
+    {
+        "id": 46,
+        "num": [
+            2279.2734685893483
+        ],
+        "den": [
+            1,
+            20.16206583501943,
+            598.6940876943431,
+            11696.564507324798,
+            0,
+            0
+        ],
+        "phase_margin_min": 48.829991080071125,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.0546909498589168,
+        "rise_time_max": 3.664754714881121,
+        "ITAE_max": 88.62322825539223
+    },
+    {
+        "id": 47,
+        "num": [
+            2637.5358858888408
+        ],
+        "den": [
+            1,
+            17.332135460800846,
+            570.4733069817328,
+            9703.927214880196,
+            0,
+            0
+        ],
+        "phase_margin_min": 45.81417410954991,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 0.8257020714686675,
+        "rise_time_max": 4.027903673591706,
+        "ITAE_max": 72.34122208560885
+    },
+    {
+        "id": 48,
+        "num": [
+            2679.349038895542
+        ],
+        "den": [
+            1,
+            16.991169671410404,
+            543.073880686381,
+            9186.127711523495,
+            0,
+            0
+        ],
+        "phase_margin_min": 49.316772758018814,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.8700688086352792,
+        "rise_time_max": 7.729699053073762,
+        "ITAE_max": 72.60727677060684
+    },
+    {
+        "id": 49,
+        "num": [
+            2624.251624579072
+        ],
+        "den": [
+            1,
+            17.157056687828355,
+            498.0342955703312,
+            8433.214653701794,
+            0,
+            0
+        ],
+        "phase_margin_min": 49.60750255309095,
+        "steadystate_error_max": 0.0001,
+        "metadata": "Fifth order system with different response speed requirements.",
+        "scenario": "other",
+        "stability_margin_min": 0.3,
+        "rise_time_min": 1.0827915959548382,
+        "rise_time_max": 6.867277234517012,
+        "ITAE_max": 74.0688827179533
+    }
+]

@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+outputs/.DS_Store
+.env
+.env.local
+.env.*.local

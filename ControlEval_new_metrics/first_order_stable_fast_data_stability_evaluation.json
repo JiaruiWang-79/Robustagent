@@ -1,0 +1,30 @@
+{
+  "data_file": "ControlEval_new_metrics/first_order_stable_fast_data.json",
+  "total_systems": 50,
+  "valid_results": 50,
+  "errors": 0,
+  "error_details": [],
+  "overall_metrics": {
+    "total": 50,
+    "correct": 50,
+    "accuracy": 1.0,
+    "tp": 50,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "specificity": 0.0
+  },
+  "scenario_metrics": {
+    "fast": {
+      "total": 50,
+      "accuracy": 1.0,
+      "tp": 50,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    }
+  }
+}
