@@ -57,7 +57,6 @@ Architecture figures live under `assets/` (for example `assets/controlagent_gene
 | Path | Purpose |
 |------|---------|
 | `main_langgraph.py` | **Recommended** entry point for the LangGraph + mixed-API pipeline. |
-| `api.py` | Legacy single-pipeline driver using `central_agent.py`. |
 | `langgraph_agent.py` | LangGraph state machine for design → evaluate → iterate. |
 | `central_agent.py` | Central-agent coordination logic used by the legacy path. |
 | `instruction.py` | Prompt templates and routing instructions. |
@@ -140,13 +139,13 @@ Common flags:
 
 The script prints controller parameters, stability outcome, metrics, and which proposals satisfy task thresholds.
 
-### Legacy driver (`api.py`)
+### Legacy single-API path (local only)
+
+The older pipeline lives in `central_agent.py`. If you keep a thin entry script named `api.py` locally, it is **gitignored** and not part of the published repository—run it only on your machine, for example:
 
 ```bash
 python api.py --dataset_dir "./ControlEval/" --dataset_files <your_file>.json
 ```
-
-(Adjust slicing / dataset filters inside `api.py` if you need full benchmarks.)
 
 ---
 
